@@ -1,109 +1,144 @@
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--                 RUPESH DAHAL | CYBERPUNK               -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:00E5FF,100:7B2CFF&text=Rupesh%20Dahal&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=DEVELOPER&descAlignY=58&animation=fadeIn)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:111B45,100:712CF9&height=180&section=header&text=Rupesh%20Dahal&fontSize=55&fontColor=00E5FF&fontAlignY=40&desc=FULL%20STACK%20DEVELOPER%20%7C%20NEPAL&descSize=15&descColor=C4B5FD&descAlignY=65&animation=twinkling"/>
 
-### ⚡ Computer Science Student  |  🌐 Full Stack Developer  |  🇳🇵 Nepal
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Rupesh+Dahal+%F0%9F%91%8B;Computer+Science+Student+%F0%9F%8E%93;Full+Stack+Developer+%F0%9F%92%BB;Building+Scalable+Applications+%F0%9F%9A%80;Always+Learning+Something+New+%E2%9C%A8" alt="Typing SVG"/>
+</a>
 
-<a href="https://github.com/rupeshdahal07"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Full+Stack+Developer;Building+useful+things+with+code;Always+learning%2C+always+building" alt="Typing SVG" /></a>
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rupesh-dahal-3b833927b/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rupesh.py/)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/rupesh.dahal.399)
-[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](http://www.rupesh07.com.np)
+<a href="https://www.linkedin.com/in/rupesh-dahal-3b833927b/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://www.instagram.com/rupesh.py/">
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+<a href="https://www.facebook.com/rupesh.dahal.399">
+<img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+</a>
+<a href="http://www.rupesh07.com.np">
+<img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+</a>
 
-![Profile Views](https://komarev.com/ghpvc/?username=rupeshdahal07&style=for-the-badge&label=PROFILE+VIEWS)
+<br/><br/>
 
+<img src="https://komarev.com/ghpvc/?username=rupeshdahal07&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 🚀 About Me
-
-> **SYSTEM ONLINE** — Building scalable applications, exploring cloud infrastructure, and learning something new every day.
+<h2 align="center">⚡ SYSTEM PROFILE</h2>
 
 ```python
 class Rupesh:
+
     def __init__(self):
         self.name = "Rupesh Dahal"
-        self.role = "Computer Science Student & Full Stack Developer"
         self.location = "Nepal 🇳🇵"
-        self.website = "www.rupesh07.com.np"
-        self.focus = ["Django", "FastAPI", "Python", "AWS", "Docker"]
-        self.interests = ["Web Development", "Cloud Computing", "System Design"]
-        self.learning = ["Advanced AWS", "DevOps Practices", "System Architecture"]
+        self.role = "Full Stack Developer"
 
-    def say_hi(self):
-        print("Thanks for visiting! Let's build something amazing together. 🚀")
+        self.focus = [
+            "Python",
+            "Django",
+            "FastAPI",
+            "AWS",
+            "Docker"
+        ]
+
+        self.interests = [
+            "Backend Engineering",
+            "Cloud Computing",
+            "System Design",
+            "Artificial Intelligence"
+        ]
+
+    def status(self):
+        return "Always learning. Always building. 🚀"
+
 
 me = Rupesh()
-me.say_hi()
+print(me.status())
 ```
 
-
-- 💡 Passionate about building scalable web apps that solve real-world problems.
-- 📫 Reach me at **rupyesdahal12@gmail.com**
-
----
-
-## 🛠️ Tech Stack
-
-**Languages & Frameworks**
-
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**Cloud, DevOps & Tools**
-
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rupeshdahal07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rupeshdahal07&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=rupeshdahal07&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-</div>
-
-## 🌌 Contribution Activity
-
-<div align="center">
-
-[![Rupesh's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rupeshdahal07&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+| ⚡ Current Status | 🚀 Mission |
+|:---:|:---:|
+| Building scalable applications | Solving real-world problems |
+| Exploring cloud architecture | Learning system design |
+| Improving engineering skills | Creating impactful products |
 
 </div>
 
 ---
 
+<h2 align="center">🛠️ TECH ARSENAL</h2>
+
 <div align="center">
 
-### ✨ Let's Connect & Collaborate
+### ⚡ Languages & Frameworks
 
-*"First, solve the problem. Then, write the code. — John Johnson"*
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,js,html,css,tailwind&theme=dark" />
 
-⭐ Explore my repositories and let's build something meaningful together!
+### ☁️ Cloud, DevOps & Tools
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:7B2CFF,100:00E5FF)
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode&theme=dark" />
+
+### 🗄️ Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&theme=dark" />
+
+</div>
+
+---
+
+<h2 align="center">📊 GITHUB STATISTICS</h2>
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=rupeshdahal07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=8B5CF6&text_color=C4B5FD&count_private=true"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rupeshdahal07&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=C4B5FD"/>
+
+<br/><br/>
+
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=rupeshdahal07&theme=tokyonight&hide_border=true&background=050816&ring=8B5CF6&fire=00E5FF&currStreakLabel=00E5FF"/>
+
+</div>
+
+---
+
+<h2 align="center">📈 CONTRIBUTION MATRIX</h2>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rupeshdahal07&bg_color=050816&color=00E5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Rupesh's%20Contribution%20Graph"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:312E81,100:7C3AED&height=3"/>
+
+<h2>💜 LET'S CONNECT & COLLABORATE</h2>
+
+*"First, solve the problem. Then, write the code."*
+
+**— John Johnson**
+
+<br/>
+
+⭐ Explore my repositories and let's build something amazing together!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:050816&height=110&section=footer"/>
 
 </div>
