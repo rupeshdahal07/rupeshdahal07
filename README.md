@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:00E5FF,100:7B2CFF&text=Rupesh%20Dahal&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=CYBERPUNK%20DEVELOPER&descAlignY=58&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:00E5FF,100:7B2CFF&text=Rupesh%20Dahal&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=DEVELOPER&descAlignY=58&animation=fadeIn)
 
 ### ⚡ Computer Science Student  |  🌐 Full Stack Developer  |  🇳🇵 Nepal
 
